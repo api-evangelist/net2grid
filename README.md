@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Net2grid is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/net2grid
+Net2grid provides AI‑driven energy analytics solutions that transform raw smart‑meter data into actionable insights for utilities, retailers, distribution system operators and aggregators. Their EnergyAI platform offers personalized customer experience, engagement, marketing, grid planning and hardware integration, helping customers achieve cleaner, more affordable energy through data‑powered decision making. The company also offers a suite of APIs for customer engagement, account management, device management and release notes, supporting developers via a dedicated portal and extensive documentation.
+
+**Areas:** Energy analytics · SaaS · APIs · Grid planning · Customer engagement
+
+## Net2grid on APIs.io
+
+Everything profiled for Net2grid is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/net2grid/](https://apis.io/providers/net2grid/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [Net2grid Account API](https://apis.io/apis/net2grid/net2grid-account-api/) — The account API from Net2grid, for account.
+- [Net2grid Account Status API](https://apis.io/apis/net2grid/net2grid-account-status-api/) — The Account Status API from Net2grid, for account status.
+- [Net2grid Authentication API](https://apis.io/apis/net2grid/net2grid-authentication-api/) — The Authentication API from Net2grid, for authentication.
+- [Net2grid Billing API](https://apis.io/apis/net2grid/net2grid-billing-api/) — The billing API from Net2grid, for billing.
+- [Net2grid Deprecated API](https://apis.io/apis/net2grid/net2grid-deprecated-api/) — The Deprecated API from Net2grid, for deprecated.
+- [Net2grid Device Management API](https://apis.io/apis/net2grid/net2grid-device-management-api/) — Device Management
+- [Net2grid Edge Analytics and Alerts API](https://apis.io/apis/net2grid/net2grid-edge-analytics-and-alerts-api/) — The Edge Analytics and Alerts API from Net2grid, for edge analytics and alerts.
+- [Net2grid Energy Insights API](https://apis.io/apis/net2grid/net2grid-energy-insights-api/) — The Energy Insights API from Net2grid, for energy insights.
+- [Net2grid Energy Measurements API](https://apis.io/apis/net2grid/net2grid-energy-measurements-api/) — The Energy Measurements API from Net2grid, for energy measurements.
+- [Net2grid Installation Profile API](https://apis.io/apis/net2grid/net2grid-installation-profile-api/) — The Installation Profile API from Net2grid, for installation profile.
+- [Net2grid Installations API](https://apis.io/apis/net2grid/net2grid-installations-api/) — The installations API from Net2grid, for installations.
+- [Net2grid NILM - Disaggregation API](https://apis.io/apis/net2grid/net2grid-nilm-disaggregation-api/) — The NILM - Disaggregation API from Net2grid, for nilm - disaggregation.
+- [Net2grid Notifications API](https://apis.io/apis/net2grid/net2grid-notifications-api/) — The Notifications API from Net2grid, for notifications.
+- [Net2grid Recommendations API](https://apis.io/apis/net2grid/net2grid-recommendations-api/) — The Recommendations API from Net2grid, for recommendations.
+- [Net2grid Registration API](https://apis.io/apis/net2grid/net2grid-registration-api/) — The Registration API from Net2grid, for registration.
+- [Net2grid Token API](https://apis.io/apis/net2grid/net2grid-token-api/) — The token API from Net2grid, for token.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Net2grid Agentic Access](https://apis.io/agentic-access/net2grid/net2grid-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [AccountDTO](https://apis.io/schemas/net2grid/net2grid-account-dto/)
+- [AccountInformationDTO](https://apis.io/schemas/net2grid/net2grid-account-information-dto/)
+- [InstallationIdentifierDTO](https://apis.io/schemas/net2grid/net2grid-installation-identifier-dto/)
+- [InstallationInfoDTO](https://apis.io/schemas/net2grid/net2grid-installation-info-dto/)
+- [PostProfileBodyDTO](https://apis.io/schemas/net2grid/net2grid-post-profile-body-dto/)
+- [ProfileAttributesDataDTO](https://apis.io/schemas/net2grid/net2grid-profile-attributes-data-dto/)
+- [PutBillPredictionNotificationDTO](https://apis.io/schemas/net2grid/net2grid-put-bill-prediction-notification-dto/)
+- [PutChannelEnableDTO](https://apis.io/schemas/net2grid/net2grid-put-channel-enable-dto/)
+- [RegistrationDTO](https://apis.io/schemas/net2grid/net2grid-registration-dto/)
+- [SetPowerThresholdsConfigDTO](https://apis.io/schemas/net2grid/net2grid-set-power-thresholds-config-dto/)
+- [UpdateCustomerInfoDTO](https://apis.io/schemas/net2grid/net2grid-update-customer-info-dto/)
+- [UpdateInstallationInfoDTO](https://apis.io/schemas/net2grid/net2grid-update-installation-info-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Net2Grid Context](https://apis.io/jsonld/net2grid/net2grid-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Net2grid API Rules](https://apis.io/rules/net2grid/net2grid-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Net2grid Authentication](https://apis.io/security/net2grid/net2grid-authentication/)
+- [Net2grid Domain Security](https://apis.io/security/net2grid/net2grid-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.net2grid.com)
+- [Documentation](https://www.net2grid.com/api)
+- [Getting started](https://www.net2grid.com/request-a-demo)
+- [API reference](https://api.net2grid.com/)
+- [Support](https://www.net2grid.com/contact-us)
+- [Changelog](https://api.net2grid.com/changelog)
+- [Blog](https://www.net2grid.com/news/categories/blog)
+- [Terms of service](https://www.net2grid.com/terms-of-use)
+- [Privacy policy](https://www.net2grid.com/privacy-policy)
+- [GitHub](https://github.com/net2grid)
+
+## API Evangelist rating
+
+**Kin Score 53.7** — developing · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 66.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 54.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 15.6** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/net2grid/](https://apis.io/providers/net2grid/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Net2grid: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/net2grid/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
